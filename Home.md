@@ -5,7 +5,7 @@ Bienvenido a la Wiki de Miru: aplicacion de seguimiento multimedia.
 * funcionamiento
 * ii. ¿Cómo se organizaron para el trabajo en grupo?
 * iii. ¿Tuvieron inconvenientes con el proyecto?
-* 1. ¿Qué decisiones tomaron para solucionar esos inconvenientes?
+  * ¿Qué decisiones tomaron para solucionar esos inconvenientes?
 * iv. Navegar el repositorio e ir explicando que hay en cada contenido del mismo.
 
 [Link al video del equipo de Miru](https://drive.google.com/file/d/1e9KEcFDzl_LGAk3CanuNEPYTes1kvjfr/view?usp=sharing)
