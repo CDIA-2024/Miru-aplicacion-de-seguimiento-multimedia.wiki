@@ -1,8 +1,8 @@
 Bienvenido a la Wiki de Miru: aplicacion de seguimiento multimedia.
 
 **Consignas**
- * i. ¿Explicar la ejecución y uso de, al menos, 3 opciones, e ir explicando su
-* funcionamiento?
+ * i. Explicar la ejecución y uso de, al menos, 3 opciones, e ir explicando su
+* funcionamiento
 * ii. ¿Cómo se organizaron para el trabajo en grupo?
 * iii. ¿Tuvieron inconvenientes con el proyecto?
 * 1. ¿Qué decisiones tomaron para solucionar esos inconvenientes?
